@@ -1,3 +1,3 @@
 ## Hi there 👋
 
-go here : brightprogrammer.in :-)
+go here : https://brightprogrammer.in :-)
